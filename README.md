@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/OpenAL/tree/OpenAL-67
+https://github.com/apple-oss-distributions/OpenAL/tree/OpenAL-71
 
 ## Updating Source
 
